@@ -73,7 +73,7 @@ Mood text → API Gateway → [Lambda] → [Bedrock knowledge base] → [Bedrock
 ## 🏅 Certifications
 - **AWS Certified AI Practitioner**, Amazon Web Services
 - **Management Essentials**, Harvard Business School Online
-- **AI Internship Program, Certificate of Completion**, South Asian Business Council of Virginia (Aug 2026) · [view](certificates/SABCVA_AI_Internship_Certificate.jpg)
+- **AI Internship Program, Certificate of Completion**, South Asian Business Council of Virginia (Aug 2026) · [view](Certificates/AyushKamathCertificate.png)
 
 ## 🚀 Leadership & activities
 - **Software Team Co-Lead, GMU Inventors & Innovations Team** (2021 – 2023): co-led the software group building the team's forest-fire-detecting drone, and served on the executive board of GMU's first hardware hackathon.
