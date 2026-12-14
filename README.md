@@ -1,4 +1,4 @@
-# I'm Ayush Kamath 
+# Ayush Kamath 
 
 **Information Technology student at George Mason University** (graduating December 2026, concentration in Database Fundamentals & Programming), focused on **cloud computing, generative AI on AWS, and backend development**.
 
