@@ -29,7 +29,7 @@ Mood text → API Gateway → [Lambda] → [Bedrock knowledge base] → [Bedrock
 - With my team, built an **AI-powered résumé reader** that reviews a résumé, recommends changes, and suggests better formats.
 - Added **job and internship matching** that gives users a list of openings that fit their skills.
 - Used **AWS Bedrock** for the AI analysis and recommendations, and **Amazon CloudFront** to deliver the web app.
-- Completed the program's training in AI, innovation and teamwork, and its community service requirements. ([Certificate](certificates/AyushKamathCertificate.jpg))
+- Completed the program's training in AI, innovation and teamwork, and its community service requirements. ([Certificate](Certificates/AyushKamathCertificate.png))
 
 **Digital Intern · Voya Financial** · Remote · May 2022 – Aug 2022
 - Worked on a Java backend service that accessed a remote database and its caching layer; built a system to clear and rebuild caches.
