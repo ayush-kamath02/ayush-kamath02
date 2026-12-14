@@ -1,4 +1,4 @@
-# Ayush Kamath 
+# Hi, I'm Ayush Kamath 👋
 
 **Information Technology student at George Mason University** (graduating December 2026, concentration in Database Fundamentals & Programming), focused on **cloud computing, generative AI on AWS, and backend development**.
 
@@ -25,6 +25,12 @@ Mood text → API Gateway → [Lambda] → [Bedrock knowledge base] → [Bedrock
 
 ## 💼 Experience
 
+**AI Intern · South Asian Business Council of Virginia (SABCVA)** · Herndon, VA · Jun 2026 – Aug 2026
+- With my team, built an **AI-powered résumé reader** that reviews a résumé, recommends changes, and suggests better formats.
+- Added **job and internship matching** that gives users a list of openings that fit their skills.
+- Used **AWS Bedrock** for the AI analysis and recommendations, and **Amazon CloudFront** to deliver the web app.
+- Completed the program's training in AI, innovation and teamwork, and its community service requirements. ([Certificate](certificates/SABCVA_AI_Internship_Certificate.jpg))
+
 **Digital Intern · Voya Financial** · Remote · May 2022 – Aug 2022
 - Worked on a Java backend service that accessed a remote database and its caching layer; built a system to clear and rebuild caches.
 - Developed an admin landing page that significantly reduced the time spent clearing caches by hand.
@@ -33,8 +39,6 @@ Mood text → API Gateway → [Lambda] → [Bedrock knowledge base] → [Bedrock
 **Tutoring Specialist II · PassCS** · Fairfax, VA · Mar 2022 – Dec 2023
 - Taught Java and Python to college students who were struggling in their programming courses, with customized study plans and goals for each student.
 
-**Customer Service Representative · Micro Center** · Fairfax, VA · Jan 2021 – Aug 2021
-- Helped new and returning customers by listening closely to their concerns and recommending solutions tailored to their needs.
 
 ---
 
@@ -52,6 +56,7 @@ Mood text → API Gateway → [Lambda] → [Bedrock knowledge base] → [Bedrock
 ![AWS Bedrock](https://img.shields.io/badge/AWS_Bedrock-232F3E?style=flat&logo=amazonwebservices&logoColor=white)
 ![AWS Lambda](https://img.shields.io/badge/AWS_Lambda-FF9900?style=flat&logo=awslambda&logoColor=white)
 ![API Gateway](https://img.shields.io/badge/API_Gateway-FF4F8B?style=flat&logo=amazonapigateway&logoColor=white)
+![CloudFront](https://img.shields.io/badge/CloudFront-8C4FFF?style=flat&logo=amazonwebservices&logoColor=white)
 ![DynamoDB](https://img.shields.io/badge/DynamoDB-4053D6?style=flat&logo=amazondynamodb&logoColor=white)
 ![Prompt Engineering](https://img.shields.io/badge/Prompt_Engineering-6E40C9?style=flat)
 
@@ -68,6 +73,7 @@ Mood text → API Gateway → [Lambda] → [Bedrock knowledge base] → [Bedrock
 ## 🏅 Certifications
 - **AWS Certified AI Practitioner**, Amazon Web Services
 - **Management Essentials**, Harvard Business School Online
+- **AI Internship Program, Certificate of Completion**, South Asian Business Council of Virginia (Aug 2026) · [view](certificates/SABCVA_AI_Internship_Certificate.jpg)
 
 ## 🚀 Leadership & activities
 - **Software Team Co-Lead, GMU Inventors & Innovations Team** (2021 – 2023): co-led the software group building the team's forest-fire-detecting drone, and served on the executive board of GMU's first hardware hackathon.
